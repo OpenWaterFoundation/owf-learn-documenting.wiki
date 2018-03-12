@@ -2,4 +2,4 @@
 
 This is just a test page to see how the Wiki works.
 
-Test [Link to Home Page](#home).
+Test [Link to Home Page](home).
